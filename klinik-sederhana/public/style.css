@@ -1,0 +1,11 @@
+body { margin:0; font-family:system-ui,sans-serif; background:#f7fafa; color:#13302f; }
+nav { display:flex; overflow-x:auto; background:#0b6e69; padding:.5rem; }
+nav button { background:none; }
+nav button[aria-current] { background:#084d49; }
+main { max-width:52rem; margin:auto; padding:1rem; }
+button { background:#0b6e69; color:#fff; border:0; border-radius:6px; padding:.6rem .9rem; font:inherit; cursor:pointer; margin:.2rem .2rem .2rem 0; }
+button.tolak { background:#a33; }
+button:disabled { opacity:.5; }
+article { background:#fff; border:1px solid #d5e3e2; border-radius:8px; padding:.8rem; margin:.6rem 0; }
+textarea, input, select { width:100%; box-sizing:border-box; font:inherit; padding:.5rem; margin:.3rem 0; }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; font-size:.8rem; }

@@ -1,0 +1,1 @@
+{"name":"klinik-sederhana","private":true,"scripts":{"start":"node --env-file-if-exists=.env.local server.js"},"engines":{"node":">=22"}}
