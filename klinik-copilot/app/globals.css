@@ -1,0 +1,6 @@
+:root { --bg:#f7fafa; --ink:#13302f; --accent:#0b6e69; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+nav { display:flex; gap:1rem; padding:1rem; overflow-x:auto; background:var(--accent); }
+nav a { color:#fff; text-transform:capitalize; text-decoration:none; }
+main { max-width:56rem; margin:auto; padding:1rem; }
